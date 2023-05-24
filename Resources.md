@@ -1,5 +1,3 @@
-# Resources
-
 Here are some useful links for you to learn more about information and technologies related to knowledge-enhanced ChatBot.
 
 ## Products
