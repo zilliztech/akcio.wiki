@@ -1,10 +1,12 @@
 # [Home](https://github.com/zilliztech/akcio/wiki)
 
-[Architecture]()
+[Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
 
-[Demo]()
+[Modules](https://github.com/zilliztech/akcio/wiki/Modules)
 
-[Resources]()
+[Demo](https://github.com/zilliztech/akcio/wiki/Demo)
+
+[Resources](https://github.com/zilliztech/akcio/wiki/Resources)
 
 # User Guide
 
@@ -18,22 +20,23 @@
 
 # Developer Guides
 
-[Agent](https://github.com/zilliztech/akcio/tree/master/agent)
+[Agent](https://github.com/zilliztech/akcio/tree/master/akcio/agent)
 - [ChatAgent]()
 
-[LLM](https://github.com/zilliztech/akcio/tree/master/llm)
+[LLM](https://github.com/zilliztech/akcio/tree/master/akcio/llm)
 - [ChatAI]()
-- [QuestionGenerator]()
 
-[Embedding](https://github.com/zilliztech/akcio/tree/master/embedding)
+[Embedding](https://github.com/zilliztech/akcio/tree/master/akcio/embedding)
 - [TextEncoder]()
 
-[Store](https://github.com/zilliztech/akcio/tree/master/store)
+[Store](https://github.com/zilliztech/akcio/tree/master/akcio/store)
 - [Vector]()
 - [Scalar]()
 - [Memory]()
 
-[Customize DataLoader](https://github.com/zilliztech/akcio/tree/master/data_loader)
+[DataLoader](https://github.com/zilliztech/akcio/tree/master/akcio/data_loader)
+- [DataParser]()
+- [QuestionGenerator]()
 
 [Contributing Guides]()
 
