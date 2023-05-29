@@ -1,42 +1,46 @@
-# [Home](https://github.com/zilliztech/akcio/wiki)
+# [Home](./Home.md)
 
-[Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
+[Architecture](./About/Architecture.md)
 
-[Modules](https://github.com/zilliztech/akcio/wiki/Modules)
+[Modules](./About/Modules.md)
 
-[Demo](https://github.com/zilliztech/akcio/wiki/Demo)
+[Demo](./About/Demo.md)
 
-[Resources](https://github.com/zilliztech/akcio/wiki/Resources)
+[Resources](./About/Resources.md)
 
-# User Guide
+# For Users
 
-[Prerequisites]()
+[Prerequisites](./Use/Prerequisites.md)
 
-[Configuration]()
+[Deployment](./Use/Deployment.md)
 
-[Deployment]()
+[Configuration](./Use/Configuration.md)
 
-[Load Data]()
+[Online Operations](./Use/Online_Operations.md)
 
-# Developer Guides
+[Offline Tools](./Use/Offline_Tools.md)
+
+[Chat Features](./Use/Chat_Features.d)
+
+# For Developers
 
 [Agent](https://github.com/zilliztech/akcio/tree/master/akcio/agent)
-- [ChatAgent]()
+- [ChatAgent](./Develop/ChatAgent.md)
 
 [LLM](https://github.com/zilliztech/akcio/tree/master/akcio/llm)
-- [ChatAI]()
+- [ChatAI](./Develop/ChatAI.md)
 
 [Embedding](https://github.com/zilliztech/akcio/tree/master/akcio/embedding)
-- [TextEncoder]()
+- [TextEncoder](./Develop/TextEncoder.md)
 
 [Store](https://github.com/zilliztech/akcio/tree/master/akcio/store)
-- [Vector]()
-- [Scalar]()
-- [Memory]()
+- [VectorStore](./Develop/VectorStore.md)
+- [ScalarStore](./Develop/ScalarStore.md)
+- [MemoryStore](./Develop/MemoryStore.md)
 
 [DataLoader](https://github.com/zilliztech/akcio/tree/master/akcio/data_loader)
-- [DataParser]()
-- [QuestionGenerator]()
+- [DataParser](./Develop/DataParser.md)
+- [QuestionGenerator](./Develop/QuestionGenerator.md)
 
 [Contributing Guides]()
 
