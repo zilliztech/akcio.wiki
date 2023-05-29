@@ -1,46 +1,45 @@
-# [Home](./Home.md)
+# [Home](https://github.com/zilliztech/akcio/wiki)
 
-[Architecture](./About/Architecture.md)
+[Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
 
-[Modules](./About/Modules.md)
+[Modules](https://github.com/zilliztech/akcio/wiki/Modules)
 
-[Demo](./About/Demo.md)
+[Demo](https://github.com/zilliztech/akcio/wiki/Demo)
 
-[Resources](./About/Resources.md)
+[Resources](https://github.com/zilliztech/akcio/wiki/Resources)
 
 # For Users
 
-[Prerequisites](./Use/Prerequisites.md)
+[Prerequisites](https://github.com/zilliztech/akcio/wiki/Prerequisites)
 
-[Deployment](./Use/Deployment.md)
+[Deployment](https://github.com/zilliztech/akcio/wiki/Deployment)
 
-[Configuration](./Use/Configuration.md)
+[Configuration](https://github.com/zilliztech/akcio/wiki/Configuration)
 
-[Online Operations](./Use/Online_Operations.md)
+[Online Operations](https://github.com/zilliztech/akcio/wiki/Online-Operations)
 
-[Offline Tools](./Use/Offline_Tools.md)
+[Offline Tools](https://github.com/zilliztech/akcio/wiki/Offline-Tools)
 
-[Chat Features](./Use/Chat_Features.d)
+[Chat Features](https://github.com/zilliztech/akcio/wiki/Chat-Features)
 
 # For Developers
 
 [Agent](https://github.com/zilliztech/akcio/tree/master/akcio/agent)
-- [ChatAgent](./Develop/ChatAgent.md)
+- [Chat Agent](https://github.com/zilliztech/akcio/wiki/Chat-Agent)
 
 [LLM](https://github.com/zilliztech/akcio/tree/master/akcio/llm)
-- [ChatAI](./Develop/ChatAI.md)
+- [Chat LLM](https://github.com/zilliztech/akcio/wiki/Chat-LLM)
 
 [Embedding](https://github.com/zilliztech/akcio/tree/master/akcio/embedding)
-- [TextEncoder](./Develop/TextEncoder.md)
+- [Text Encoder](https://github.com/zilliztech/akcio/wiki/Text-Encoder)
 
 [Store](https://github.com/zilliztech/akcio/tree/master/akcio/store)
-- [VectorStore](./Develop/VectorStore.md)
-- [ScalarStore](./Develop/ScalarStore.md)
-- [MemoryStore](./Develop/MemoryStore.md)
+- [Vector Store](https://github.com/zilliztech/akcio/wiki/Vector-Store)
+- [Scalar Store](https://github.com/zilliztech/akcio/wiki/Scalar-Store)
+- [Memory Store](https://github.com/zilliztech/akcio/wiki/Memory-Store)
 
 [DataLoader](https://github.com/zilliztech/akcio/tree/master/akcio/data_loader)
-- [DataParser](./Develop/DataParser.md)
-- [QuestionGenerator](./Develop/QuestionGenerator.md)
+- [Data Parser](https://github.com/zilliztech/akcio/wiki/Data-Parser)
+- [Question Generator](https://github.com/zilliztech/akcio/wiki/Question-Generator)
 
-[Contributing Guides]()
 
