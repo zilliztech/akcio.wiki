@@ -3,7 +3,7 @@ Welcome to the Akcio wiki!
 ## About Akcio
 
 With Akcio, you are able to build a knowledge-enhanced ChatBot using LLM service like ChatGPT.
-The system is built on top of Langchain Agent using vector database for semantic search and memory storage for context support. You can find more about the workflow and related sources through documents:
+The system is built on top of LangChain Agent using vector database for semantic search and memory storage for context support. You can find more about the workflow and related sources through documents:
 
   - [Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
   - [Modules](https://github.com/zilliztech/akcio/wiki/Modules)
