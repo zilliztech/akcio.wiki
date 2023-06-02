@@ -23,23 +23,9 @@ $ cd akcio
 $ pip install -r requirements.txt
 ```
 
-3. Configuration (Optional)
+3. Configuration
 
-Modify `store/config.py` to change connection addresses:
-
-```python
-# Vector db configs
-vectordb_config = {
-   'host': 'localhost',
-   'port': 19530,
-   'top_k': 10,
-}
-
-# Memory db configs
-memorydb_config = {
-   'connect_str': 'postgresql://postgres:postgres@localhost/chat_history'
-}
-```
+Refer to [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration).
 
 4. Start Gradio
 
@@ -47,15 +33,25 @@ memorydb_config = {
 python gradio_demo.py
 ```
 
-<img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_run.png' width='60%' alignment='centre'>
+<p align='center'>
+   <img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_run.png' width='60%'>
+</p>
+
 
 5. Open in browser
 
 Open local or public url returned by step 4 to access the online demo.
 
-<img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_ui.png' width='60%' alignment='centre'>
-
 ## Play it Online
 
 - Load data
+
+<p align='center'>
+   <img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_insert.png' width='60%'>
+</p>
+
 - Start conversation
+
+<p align='center'>
+   <img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_query.png' width='60%'>
+</p>
