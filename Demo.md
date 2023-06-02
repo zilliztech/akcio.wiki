@@ -6,6 +6,7 @@
 Before getting started, you need to have database services ready to connect.
 For example, if you're using default modules, you should prepare:
 - vector store: [Milvus](https://milvus.io/docs) or [Zilliz Cloud](https://zilliz.com/doc/quick_start)
+- scalar store: [Elastic](https://https://www.elastic.co/)
 - memory store: [Postgresql](https://www.postgresqltutorial.com)
 
 Follow steps below to build a Gradio demo:
