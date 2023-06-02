@@ -1,9 +1,13 @@
 
+<p align="center">
+  <img src='https://github.com/zilliztech/akcio/blob/master/pics/architecture.png' width='75%'>
+</p>
+
 **Akcio** is a chatbot system that utilizes a retrieval augmented large language model (LLM) to provide users with more accurate and relevant information. The system is designed to retrieve related information from a knowledge base through semantic search and then generate an answer using a large language model or service such as GPT-3.5.
 
-<img src='https://github.com/zilliztech/akcio/blob/master/pics/architecture.png' width='75%' alignment='centre'>
-
-The Akcio system comprises five modules: Agent, LLM, Embedding, Store, and DataLoader. If you want to learn more about each of these modules, you can refer to [Modules](​https://github.com/zilliztech/akcio/wiki/Modules). The entire architecture is constructed using these modules and can be divided into two main phases: the Insert phase and the Query phase. Now, let's take a closer look at each of these stages.
+The Akcio system comprises five modules: Agent, LLM, Embedding, Store, and DataLoader.
+If you want to learn more about each of these modules, you can refer to [Modules](https://github.com/zilliztech/akcio/wiki/Modules).
+The entire architecture is constructed using these modules and can be divided into two main phases: the Insert phase and the Query phase. Now, let's take a closer look at each of these stages.
 
 ## Insert
 
