@@ -22,7 +22,7 @@ For ease of use, Akcio builds system with default modules and starts service usi
   - User Guide
     - [Online Operations](https://github.com/zilliztech/akcio/wiki/Online-Operations)
     - [Offline Tools](https://github.com/zilliztech/akcio/wiki/Offline-Tools)
-    - [Chat Features](https://github.com/zilliztech/akcio/wiki/Chat-Features.d)
+
 
 ## Customization
 

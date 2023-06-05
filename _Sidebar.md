@@ -20,7 +20,6 @@
 
 [Offline Tools](https://github.com/zilliztech/akcio/wiki/Offline-Tools)
 
-[Chat Features](https://github.com/zilliztech/akcio/wiki/Chat-Features)
 
 # For Developers
 
