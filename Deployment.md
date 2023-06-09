@@ -3,26 +3,31 @@ you are ready to deploy the Akcio system.
 
 1. Set up connections
 
-    The commands below set up default modules with your accounts.
-    To configure more arguments, refer to [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration).
+    The commands below simply set up default modules with your environment.
+    To configure more arguments, refer to [Configuration Guide](https://github.com/zilliztech/akcio/wiki/Configuration).
 
-    ```shell
-    # Set up LLM (eg. OpenAI)
-    $ export OPENAI_API_KEY=your_keys_here
+    - Set up LLM (eg. OpenAI)
+        ```shell
+        $ export OPENAI_API_KEY=your_keys_here
+        ```
+    - Set up Vector Store (eg. Milvus or Zilliz Cloud)
+        ```shell
+        $ export MILVUS_URI=https://localhost:19530
+        ```
 
-    # Set up Vector Store (eg. Milvus)
-    $ export MILVUS_HOST=localhost
-    $ export MILVUS_PORT=19530
+    - (Optional) Set up Scalar Store (eg. Elastic)
+        > To enable scalar store, set `USE_SCALAR=True` in [store configuration](https://github.com/zilliztech/akcio/blob/master/src/store/config.py) under store directory.
+        ```shell
+        $ export ES_HOSTS=https://localhost:9200
+        $ export ES_CA_CERTS=path/to/es_ca_certs
+        $ export ES_USER=elastic
+        $ export ES_PASSWORD=your_es_password
+        ```
 
-    # Set up Scalar Store (eg. Elastic)
-    $ export ES_HOSTS=https://localhost:9200
-    $ export ES_CA_CERTS=path/to/es_ca_certs
-    $ export ES_USER=elastic
-    $ export ES_PASSWORD=your_es_password
-
-    # Set up Memory Store (eg. Postgresql)
-    $ export PG_URI=postgresql://postgres:postgres@localhost/chat_history
-    ```
+    - Set up Memory Store (eg. Postgresql)
+        ```shell
+        $ export PG_URI=postgresql://postgres:postgres@localhost/chat_history
+        ```
 
 2. Start service using FastAPI
 

@@ -26,6 +26,12 @@ In order to adapt the LangChain agent, this must be a [LangChain BaseChatModel](
 
 By default, it uses ChatOpenAI from LangChain, which calls the chat service of OpenAI. Refer to [LangChain Models](https://python.langchain.com/en/latest/modules/models.html) for more LLM options.
 
+Supported methods:
+
+- [OpenAI Chat](https://github.com/zilliztech/akcio/blob/master/src/llm/openai_chat.py)
+- [HuggingFace Dolly](https://github.com/zilliztech/akcio/blob/master/src/llm/dolly_chat.py)
+- More models or services (todo) 
+
 Here are some useful links:
 
 - [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration#llm): configure LLM module such as switching model, modifying temperature, etc.
@@ -37,6 +43,11 @@ The Embedding module provides methods to convert unstructured data to embeddings
 In order to adapt LangChain agent and the vector store, this module must follow [LangChain Embeddings](https://python.langchain.com/en/latest/modules/models/text_embedding.html).
 
 The default module TextEncoder is implemented in VectorStore as a built-in embedding method.
+
+Supported methods:
+
+- [OpenAI Embedding](https://github.com/zilliztech/akcio/blob/master/src/embedding/openai_embedding.py)
+- [HuggingFace Hub](https://github.com/zilliztech/akcio/blob/master/src/embedding/langchain_huggingface.py)
 
 Here are some useful links:
 
@@ -56,12 +67,23 @@ The VectorStore is also responsible for embedding storage and semantic search in
 It accepts either text or embedding inputs.
 For text inputs, it uses a predefined embedding method to convert inputs into embeddings.
 
+Supported methods:
+- [Milvus/Zilliz Cloud](https://github.com/zilliztech/akcio/blob/master/src/store/vector_store/milvus.py)
+- Other vector databases (todo)
+
+Here are some useful links:
+
 - [Customization](https://github.com/zilliztech/akcio/wiki/Vector-Store): write your own Embedding module.
 
 **ScalarStore**
 
 The Scalar Store is where the metadata of the documents is stored.
 It allows for efficient keyword-based search to provide additional information retrieval.
+
+Supported methods:
+
+- [Elastic](https://github.com/zilliztech/akcio/blob/master/src/store/scalar_store/es.py)
+- Other databases (todo)
 
 Here are some useful links:
 
@@ -72,6 +94,13 @@ Here are some useful links:
 The Memory Store is responsible for storing and recalling the chat history.
 It stores information such as user queries, chatbot responses, and session details.
 With this module, the system is able to support fluent multi-round conversations.
+
+Supported methods:
+
+- [Postgresql](https://github.com/zilliztech/akcio/blob/master/src/store/memory_store/pg.py)
+- Other databases (todo)
+
+Here are some useful links:
 
 - [Customization](https://github.com/zilliztech/akcio/wiki/Memory-Store): write your own MemoryStore module.
 
@@ -88,6 +117,13 @@ Visit [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration#dat
 The DataParser parses documents from given data source and split documents into a list of doc chunks.
 By default, it allows files or urls as data source, and uses [LangChain RecursiveCharacterTextSplitter](https://python.langchain.com/en/latest/modules/indexes/text_splitters.html) to split documents.
 
+Supported methods:
+- LangChain text splitter
+- [Customized markdown splitter](https://github.com/zilliztech/akcio/blob/master/src/data_loader/data_splitter.py)
+- Other text splitters (todo)
+
+Here are some useful links:
+
 - [Customization](https://github.com/zilliztech/akcio/wiki/Data-Parser): write your own DataParser module, for example, using a different text splitter.
 
 ### QuestionGenerator
@@ -96,5 +132,7 @@ The QuestionGenerator is used to build advanced knowledge base.
 It splits a document as smaller chunks and then uses LLM service, such as ChatGPT, to generate potential questions with answers available in the document.
 In this case, the system stores embeddings of extracted questions instead of the original documents.
 In the query flow, the system will searches for similar questions from vector store, and then returns the source document of retrieved questions.
+
+Here are some useful links:
 
 - [Customization](https://github.com/zilliztech/akcio/wiki/Question-Generator): write your own QuestionGenerator.

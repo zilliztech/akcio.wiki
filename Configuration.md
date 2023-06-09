@@ -86,16 +86,20 @@ You need to check if your services are available using default values:
 ```python
 import os
 
+USE_SCALAR = False # set as True to enable scalar store
+
 # Vector db configs
 vectordb_config = {
     'connection_args': {
-        'host': os.getenv('MILVUS_HOST', 'localhost'),
-        'port': os.getenv('MILVUS_PORT', '19530'),
+        'uri': os.getenv('MILVUS_URI', 'https://localhost:19530'),
         },
+        # 'user': os.getenv('MILVUS_USER', 'user_name'),
+        # 'password': os.getenv('MILVUS_PASSWORD', 'password_goes_here'),
+        # 'secure': True,
         'top_k': 10,
         'index_params': {
             'metric_type': 'IP',
-            'index_type': 'IVF_FLAT',
+            'index_type': 'IVF_FLAT', # 'AUTOINDEX' for zilliz cloud
             'params': {'nlist': 1024}
             }
 }
