@@ -8,6 +8,8 @@
 
 [Resources](https://github.com/zilliztech/akcio/wiki/Resources)
 
+[Contributing](https://github.com/zilliztech/akcio/wiki/Contributing)
+
 # For Users
 
 [Prerequisites](https://github.com/zilliztech/akcio/wiki/Prerequisites)

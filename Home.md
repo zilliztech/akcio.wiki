@@ -3,13 +3,15 @@ Welcome to the Akcio wiki!
 ## About Akcio
 
 With Akcio, you are able to build a knowledge-enhanced ChatBot using LLM service like ChatGPT.
-The system is built on top of LangChain Agent using vector database for semantic search and memory storage for context support. You can find more about the workflow and related sources through documents:
+The system is built on top of LangChain Agent using vector database for semantic search and memory storage for context support.
+You can find more about the workflow and related sources through documents:
 
   - [Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
   - [Modules](https://github.com/zilliztech/akcio/wiki/Modules)
   - [Demo](https://github.com/zilliztech/akcio/wiki/Demo)
   - [Resources](https://github.com/zilliztech/akcio/wiki/Resources)
 
+Our team leverages this technology to bring forth an online product: **[OSSChat](osschat.io)**.
 
 ## General Use
 
@@ -36,3 +38,10 @@ Akcio has its modules independent, which enables the flexibility of module custo
   - [Store: MemoryStore](https://github.com/zilliztech/akcio/wiki/Memory-Store)
   - [DataLoader: DataParser](https://github.com/zilliztech/akcio/wiki/Data-Parser)
   - [DataLoader: QuestionGenerator](https://github.com/zilliztech/akcio/wiki/Question-Generator)
+
+
+## Contributing
+
+We welcome contributions from the community to help improve and grow Akcio!
+
+For instructions on how to contribute, please refer to our [contribution guide](https://github.com/zilliztech/akcio/wiki/Contributing)
