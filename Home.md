@@ -1,5 +1,7 @@
 Welcome to the Akcio wiki!
 
+> By using Akcio or any part of Akcio, you agree to the [Terms of Service](https://github.com/zilliztech/akcio/wiki/Terms-of-Service).
+
 ## About Akcio
 
 With Akcio, you are able to build a knowledge-enhanced ChatBot using LLM service like ChatGPT.

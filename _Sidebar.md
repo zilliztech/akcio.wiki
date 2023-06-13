@@ -10,6 +10,8 @@
 
 [Contributing](https://github.com/zilliztech/akcio/wiki/Contributing)
 
+[Terms of Service](https://github.com/zilliztech/akcio/wiki/Terms-of-Service)
+
 # For Users
 
 [Prerequisites](https://github.com/zilliztech/akcio/wiki/Prerequisites)
