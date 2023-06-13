@@ -1,6 +1,6 @@
 Welcome to the Akcio wiki!
 
-> By using Akcio or any part of Akcio, you agree to the [Terms of Service](https://github.com/zilliztech/akcio/wiki/Terms-of-Service).
+**Important Notice**: By using Akcio or any part of Akcio, you agree to the [Terms of Service](https://github.com/zilliztech/akcio/wiki/Terms-of-Service).
 
 ## About Akcio
 

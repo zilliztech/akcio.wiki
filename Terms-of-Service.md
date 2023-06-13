@@ -1,5 +1,3 @@
-# Terms of Service
-
 Updated June 2, 2023
 
 Thank you for using Akcio!
