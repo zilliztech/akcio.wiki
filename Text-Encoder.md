@@ -20,9 +20,9 @@ query_embedding = encoder.embed_query('test')
 
 ## Customization
 
-To change embedding method used in operations, you can modify [__init__.py](https://github.com/zilliztech/akcio/blob/master/src/embedding/__init__.py) to import a different TextEncoder.
+To change embedding method used in operations, you can modify [__init__.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/embedding/__init__.py) to import a different TextEncoder.
 For example, changing `.langchain_huggingface` to `.openai_embedding` in the init file will switch to OpenAI embedding.
-In the meantime, don't forget to modify [config.py](https://github.com/zilliztech/akcio/blob/master/src/embedding/config.py) for a changed embedding method.
+In the meantime, don't forget to modify [config.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/embedding/config.py) for a changed embedding method.
 The text encoder should inherit LangChain Embeddings and you can rewrite the methods `embed_documents` and `embed_query` to customize the module:
 
 ```python

@@ -1,7 +1,7 @@
 ChatAgent is able to build a chat system with action options from given tools such as doc retrieval through vector store.
 It also accepts llm and memory modules as parameters to enable more flexibility.
 
-The default ChatAgent is based on LangChain `ConversationChatAgent`, using [pre-defined prompts](https://github.com/zilliztech/akcio/blob/master/src/agent/agent/prompt.py).
+The default ChatAgent is based on LangChain `ConversationChatAgent`, using [pre-defined prompts](https://github.com/zilliztech/akcio/blob/main/src_langchain/agent/agent/prompt.py).
 If you want to modify prompt templates, refer to [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration#agent).
 
 ## Example Usage
@@ -37,7 +37,7 @@ final_answer = agent_chain.run(input='Test question')
 ## Customize Modules
 
 **Customize ChatAgent**: The ChatAgent should inherit Langchain ConversationalChatAgent.
-You can modify module methods in [chat_agent.py](https://github.com/zilliztech/akcio/blob/master/src/agent/agent/chat_agent.py) under agent directory. 
+You can modify module methods in [chat_agent.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/agent/agent/chat_agent.py) under agent directory. 
 
 ```python
 from typing import Any, List, Optional, Sequence
@@ -86,7 +86,7 @@ class ChatAgent(ConversationalChatAgent):
         return super().create_prompt(tools, system_message=PREFIX, human_message=SUFFIX, input_variables, OutPutParser)
 ```
 
-**output parser**: you can modify [OutputParser](https://github.com/zilliztech/akcio/blob/master/src/agent/agent/output_parser.py) under agent directory.
+**output parser**: you can modify [OutputParser](https://github.com/zilliztech/akcio/blob/main/src_langchain/agent/agent/output_parser.py) under agent directory.
 
 ```python
 from langchain.agents.conversational_chat.output_parser import ConvoOutputParser

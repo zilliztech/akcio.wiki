@@ -16,7 +16,7 @@ you are ready to deploy the Akcio system.
         ```
 
     - (Optional) Set up Scalar Store (eg. Elastic)
-        > To enable scalar store, set `USE_SCALAR=True` in [store configuration](https://github.com/zilliztech/akcio/blob/master/src/store/config.py) under store directory.
+        > To enable scalar store, set `USE_SCALAR=True` in [store configuration](https://github.com/zilliztech/akcio/blob/main/src_langchain/store/config.py) under store directory.
         ```shell
         $ export ES_HOSTS=https://localhost:9200
         $ export ES_CA_CERTS=path/to/es_ca_certs
@@ -42,7 +42,7 @@ you are ready to deploy the Akcio system.
     Visit https://localhost:8900/docs in browser to access the web service.
 
     <p align='center'>
-        <img src='https://github.com/zilliztech/akcio/blob/master/pics/fastapi.png' width='75%'>
+        <img src='https://github.com/zilliztech/akcio/blob/main/pics/fastapi.png' width='75%'>
     </p>
 
     > `/`: Check service status

@@ -1,4 +1,3 @@
-# Generate Questions
 ## Why generate questions?
 In a knowledge-based question answering retrieval system，If you directly search the vector database through the user's question, you are searching for the answer through the question. This needs to be guaranteed that the embedding space of the question and the answer is consistent. In this case, you must use a limited or specially trained embedding model on question-answer pairs.  
 

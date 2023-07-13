@@ -6,7 +6,7 @@ Please note this is only for users to set up the system, which does NOT include 
 [Optional]:
 
 It is optional to configure agent.
-If you want to change prompt template for your scenarios, you can modify prompt template via [prompt.py](https://github.com/zilliztech/akcio/blob/master/src/agent/prompt.py) under the agent directory:
+If you want to change prompt template for your scenarios, you can modify prompt template via [prompt.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/agent/prompt.py) under the agent directory:
 
 ```python
 # Set system prompt
@@ -35,7 +35,7 @@ $ export OPENAI_API_KEY=your_keys_here
 [Optional]:
 
 By default, the LLM module calls OpenAI Chat service using GPT-3.5 model with a temperature value of 0.
-If you want to change LLM parameters, you can modify [config.py](https://github.com/zilliztech/akcio/blob/master/src/llm/config.py) under the llm directory.
+If you want to change LLM parameters, you can modify [config.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/llm/config.py) under the llm directory.
 
 ```python
 chatllm_configs = {
@@ -63,7 +63,7 @@ By default, the embedding module uses [LangChain SentenceTransformersEmbeddings]
 - dim: 768
 - normalization: True
 
-If you want to change model or disable normalization, you can modify [config.py](https://github.com/zilliztech/akcio/blob/master/src/embedding/config.py) under embedding directory.
+If you want to change model or disable normalization, you can modify [config.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/embedding/config.py) under embedding directory.
 
 ```python
 # Text embedding
@@ -80,7 +80,7 @@ You can find more model names for sentence embedding at [SBert](https://www.sber
 
 [Mandatory]:
 
-Configurations for each store service is set up via [config.py](https://github.com/zilliztech/akcio/blob/master/src/store/config.py) under store directory.
+Configurations for each store service is set up via [config.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/store/config.py) under store directory.
 You need to check if your services are available using default values:
 
 ```python
@@ -144,7 +144,7 @@ $ export PG_URI=postgresql://postgres:postgres@localhost/chat_history
 
 By default, DataParser splits a document into chunks with size of 300 and uses GPT-3.5 to extract questions.
 
-To configure the module, you can modify [config.py](https://github.com/zilliztech/akcio/blob/master/src/data_loader/config.py) under the data_loader directory.
+To configure the module, you can modify [config.py](https://github.com/zilliztech/akcio/blob/main/src_langchain/data_loader/config.py) under the data_loader directory.
 
 ```python
 dataparser_config = {

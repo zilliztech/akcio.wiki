@@ -35,7 +35,7 @@ python gradio_demo.py
 ```
 
 <p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_run.png' width='60%'>
+   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_run.png' width='60%'>
 </p>
 
 
@@ -48,11 +48,11 @@ Open local or public url returned by step 4 to access the online demo.
 - Load data
 
 <p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_insert.png' width='60%'>
+   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_insert.png' width='60%'>
 </p>
 
 - Start conversation
 
 <p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/master/pics/gradio_query.png' width='60%'>
+   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_query.png' width='60%'>
 </p>

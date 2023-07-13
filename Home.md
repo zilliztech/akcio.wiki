@@ -5,7 +5,8 @@ Welcome to the Akcio wiki!
 ## About Akcio
 
 With Akcio, you are able to build a knowledge-enhanced ChatBot using LLM service like ChatGPT.
-The system is built on top of LangChain Agent using vector database for semantic search and memory storage for context support.
+You will learn how to start a backend service using FastAPI, which provides standby APIs to support further applications.
+Alternatively, we show how to use Gradio to build an online demo with user interface.
 You can find more about the workflow and related sources through documents:
 
   - [Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
@@ -30,16 +31,25 @@ For ease of use, Akcio builds system with default modules and starts service usi
 
 ## Customization
 
-Akcio has its modules independent, which enables the flexibility of module customization. With documents below, you are able to build your own chatbot with modules customized before starting service.
+Akcio offers two AI platforms to choose from: [Towhee](https://github.com/towhee-io/towhee) or [LangChain](https://github.com/hwchase17/langchain). Both modes allow customization by modifying submodules.
 
-  - [Agent: ChatAgent](https://github.com/zilliztech/akcio/wiki/Chat-Agent)
-  - [LLM: ChatLLM](https://github.com/zilliztech/akcio/wiki/Chat-LLM)
-  - [Embedding: TextEncoder](https://github.com/zilliztech/akcio/wiki/Text-Encoder)
-  - [Store: VectorStore](https://github.com/zilliztech/akcio/wiki/Vector-Store)
-  - [Store: ScalarStore](https://github.com/zilliztech/akcio/wiki/Scalar-Store)
-  - [Store: MemoryStore](https://github.com/zilliztech/akcio/wiki/Memory-Store)
-  - [DataLoader: DataParser](https://github.com/zilliztech/akcio/wiki/Data-Parser)
-  - [DataLoader: QuestionGenerator](https://github.com/zilliztech/akcio/wiki/Question-Generator)
+- Towhee:
+
+In Towhee mode, the source code includes two main parts: pipelines & memory.
+You can check the following documents to learn how to customize each part:
+
+- [Pipelines](https://github.com/zilliztech/akcio/wiki/Towhee-Pipelines)
+- [Memory](https://github.com/zilliztech/akcio/wiki/Towhee-Memory)
+
+- LangChain:
+
+In LangChain mode, Akcio has its modules independent, which enables the flexibility of module customization. With documents below, you are able to build your own chatbot with modules customized before starting service.
+
+  - [Agent: ChatAgent](https://github.com/zilliztech/akcio/wiki/LangChain-Agent)
+  - [LLM: ChatLLM](https://github.com/zilliztech/akcio/wiki/LangChain-LLM)
+  - [Embedding: TextEncoder](https://github.com/zilliztech/akcio/wiki/LangChain-Embedding)
+  - [Store: VectorStore, ScalarStore, MemoryStore](https://github.com/zilliztech/akcio/wiki/LangChain-Store)
+  - [DataLoader: DataParser](https://github.com/zilliztech/akcio/wiki/LangChain-DataLoader)
 
 
 ## Contributing
