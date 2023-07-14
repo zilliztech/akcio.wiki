@@ -27,22 +27,18 @@
 
 # For Developers
 
-[Agent](https://github.com/zilliztech/akcio/tree/main/akcio/agent)
-- [Chat Agent](https://github.com/zilliztech/akcio/wiki/Chat-Agent)
+Towhee
+- [Pipelines](https://github.com/zilliztech/akcio/wiki/Towhee-Pipelines)
+- [Memory](https://github.com/zilliztech/akcio/wiki/Towhee-Memory)
 
-[LLM](https://github.com/zilliztech/akcio/tree/main/akcio/llm)
-- [Chat LLM](https://github.com/zilliztech/akcio/wiki/Chat-LLM)
+LangChain
+- [Agent](https://github.com/zilliztech/akcio/wiki/LangChain-Agent)
+- [LLM](https://github.com/zilliztech/akcio/wiki/LangChain-LLM)
+- [Embedding](https://github.com/zilliztech/akcio/wiki/LangChain-Embedding)
+- [Store](https://github.com/zilliztech/akcio/wiki/LangChain-Store)
+- [DataLoader](https://github.com/zilliztech/akcio/wiki/LangChain-DataLoader)
 
-[Embedding](https://github.com/zilliztech/akcio/tree/main/akcio/embedding)
-- [Text Encoder](https://github.com/zilliztech/akcio/wiki/Text-Encoder)
-
-[Store](https://github.com/zilliztech/akcio/tree/main/akcio/store)
-- [Vector Store](https://github.com/zilliztech/akcio/wiki/Vector-Store)
-- [Scalar Store](https://github.com/zilliztech/akcio/wiki/Scalar-Store)
-- [Memory Store](https://github.com/zilliztech/akcio/wiki/Memory-Store)
-
-[DataLoader](https://github.com/zilliztech/akcio/tree/main/akcio/data_loader)
-- [Data Parser](https://github.com/zilliztech/akcio/wiki/Data-Parser)
+Others
 - [Question Generator](https://github.com/zilliztech/akcio/wiki/Question-Generator)
 
 
