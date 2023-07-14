@@ -64,7 +64,10 @@ If you're interested in contributing to the `zilliztech/akcio` codebase, follow 
 
 4. During development, you might want to run `pylint`. You can do so with one of the commands below:
     ```bash
-    $ pylint --rcfile=.pylintrc --output-format=colorized src
+    $ pip install pylint==2.10.2
+    $ pylint --rcfile=.pylintrc --output-format=colorized src_towhee
+    $ pylint --rcfile=.pylintrc --output-format=colorized src_langchain
+    $ pylint --rcfile=.pylintrc --output-format=colorized offline_tools
     ```
 
 6. Submit your pull request on Github. Folks in the community will discuss your pull request, and maintainers might ask you for some changes. This happens very frequently (including maintainers themselves), so don't worry if it happens to you as well.

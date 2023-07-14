@@ -147,7 +147,7 @@ you just need to follow commands below:
     ```
 
 - (Optional) Set up Scalar Store (eg. Elastic)
-    > To enable scalar store, set `USE_SCALAR=True` in [store configuration](https://github.com/zilliztech/akcio/blob/main/src_langchain/store/config.py) under store directory.
+    > To enable scalar store, set `USE_SCALAR=True` in [configuration](https://github.com/zilliztech/akcio/blob/main/config.py).
     ```shell
     $ export ES_HOSTS=https://localhost:9200
     $ export ES_CA_CERTS=path/to/es_ca_certs

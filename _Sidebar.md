@@ -2,8 +2,6 @@
 
 [Architecture](https://github.com/zilliztech/akcio/wiki/Architecture)
 
-[Modules](https://github.com/zilliztech/akcio/wiki/Modules)
-
 [Demo](https://github.com/zilliztech/akcio/wiki/Demo)
 
 [Resources](https://github.com/zilliztech/akcio/wiki/Resources)
