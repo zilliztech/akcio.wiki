@@ -1,6 +1,6 @@
 Welcome to the Akcio wiki!
 
-**Important Notice**: By using Akcio or any part of Akcio, you agree to the [Terms of Service](https://github.com/zilliztech/akcio/wiki/Terms-of-Service).
+[Akcio](https://github.com/zilliztech/akcio) is published under the [Server Side Public License (SSPL) v1](https://github.com/zilliztech/akcio/blob/main/LICENSE).
 
 ## About Akcio
 
