@@ -35,15 +35,15 @@ Akcio offers two AI platforms to choose from: [Towhee](https://github.com/towhee
 
 - Towhee:
 
-In Towhee mode, the source code includes two main parts: pipelines & memory.
-You can check the following documents to learn how to customize each part:
+  In Towhee mode, the source code includes two main parts: pipelines & memory.
+  You can check the following documents to learn how to customize each part:
 
-- [Pipelines](https://github.com/zilliztech/akcio/wiki/Towhee-Pipelines)
-- [Memory](https://github.com/zilliztech/akcio/wiki/Towhee-Memory)
+  - [Pipelines](https://github.com/zilliztech/akcio/wiki/Towhee-Pipelines)
+  - [Memory](https://github.com/zilliztech/akcio/wiki/Towhee-Memory)
 
 - LangChain:
 
-In LangChain mode, Akcio has its modules independent, which enables the flexibility of module customization. With documents below, you are able to build your own chatbot with modules customized before starting service.
+  In LangChain mode, Akcio has its modules independent, which enables the flexibility of module customization. With documents below, you are able to build your own chatbot with modules customized before starting service.
 
   - [Agent: ChatAgent](https://github.com/zilliztech/akcio/wiki/LangChain-Agent)
   - [LLM: ChatLLM](https://github.com/zilliztech/akcio/wiki/LangChain-LLM)
