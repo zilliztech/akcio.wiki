@@ -56,12 +56,12 @@ Open local or public url returned by step 4 to access the online demo.
 
 - Load data
 
-<p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_insert.png' width='60%'>
+<p align='center' width='60%'>
+   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_insert.png'>
 </p>
 
 - Start conversation
 
-<p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_query.gif' width='60%'>
+<p align='center' width='60%'>
+   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_query.gif'>
 </p>
