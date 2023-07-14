@@ -22,7 +22,7 @@ Then you can follow steps below to download source codes and install required de
 
     Here are versions verified:
     | package | version |
-    | -- | -- |
+    |:--:|:--:|
     | langchain | 0.0.230 |
     | towhee | 1.1.0 |
     | unstructured | 0.7.0 |
