@@ -26,6 +26,4 @@ You can modify [config.py](https://github.com/zilliztech/akcio/blob/main/config.
 
 - `SYSTEM_PROMPT`: The system message will be passed to LLM service.
 - `QUERY_PROMPT`: The prompt template will be used to process a user's query.
-- `PROMPT_OP`:
-
-    The function to prepare messages for a LLM operator, which is used in search pipeline. By default, it is operator [prompt/template](https://towhee.io/prompt/template) applied with `SYSTEM_PROMPT` and `QUERY_PROMPT`. 
+- `PROMPT_OP`: The function to prepare messages for a LLM operator, which is used in search pipeline. By default, it is operator [prompt/template](https://towhee.io/prompt/template) applied with `SYSTEM_PROMPT` and `QUERY_PROMPT`. 
