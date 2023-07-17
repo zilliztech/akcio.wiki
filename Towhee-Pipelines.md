@@ -20,7 +20,7 @@ The `TowheePipelines` prepares insert and search pipeline for the system. It sho
 
 By default, it uses [Zilliz Cloud or Milvus](https://www.zilliz.com) to store documents with embeddings.
 If scalar store is enabled, it will use [Elastic](https://www.elastic.co) as default scalar store.
-You can modify [config.py](../../config.py) to configure it.
+You can modify [config.py](https://github.com/zilliztech/akcio/blob/main/config.py) to configure it.
 
 ## Prompt
 
