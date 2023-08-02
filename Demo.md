@@ -1,6 +1,10 @@
 - [Build a Demo](#build-a-demo)
 - [Play it Online](#play-it-online)
 
+<p align='center'>
+   <img src='https://github.com/towhee-io/data/raw/main/akcio/akcio_gradio.gif' width='60%'>
+</p>
+
 ## Build a Demo
 
 Before getting started, you need to have llm and database services ready to connect.
@@ -44,7 +48,7 @@ python gradio_demo.py --towhee
 ```
 
 <p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_run.png' width='60%'>
+   <img src='https://github.com/towhee-io/data/raw/main/akcio/gradio_run.png' width='60%'>
 </p>
 
 
@@ -54,14 +58,29 @@ Open local or public url returned by step 4 to access the online demo.
 
 ## Play it Online
 
-- Load data
+- Add project
 
-<p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_insert.png' width='60%'>
-</p>
+   <table>
+   <tr>
+      <th align="center">
+         Enter url
+      </th>
+      <th align="center">
+         Upload file
+      </th>
+   </tr>
+   <tr>
+      <td width="40%">
+         <img src="https://github.com/towhee-io/data/raw/main/akcio/gradio_add_url.png" />
+      </td>
+      <td width="42%">
+         <img src="https://github.com/towhee-io/data/raw/main/akcio/gradio_add_file.png" />
+      </td>
+   </tr>
+   </table>
 
-- Start conversation
+- Start Conversation
 
-<p align='center'>
-   <img src='https://github.com/zilliztech/akcio/blob/main/pics/gradio_query.gif' width='60%'>
-</p>
+   <p align='center'>
+      <img src='https://github.com/towhee-io/data/raw/main/akcio/gradio_chat.png' width='50%'>
+   </p>
