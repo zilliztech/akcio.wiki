@@ -16,45 +16,54 @@ Follow steps below to build a demo with Gradio interface:
 
 1. Downloads
 
-```shell
-$ git clone https://github.com/zilliztech/akcio.git
-$ cd akcio
-```
+   ```shell
+   $ git clone https://github.com/zilliztech/akcio.git
+   $ cd akcio
+   ```
 
 2. Installation
 
-```shell
-$ pip install -r requirements.txt
-```
+   ```shell
+   $ pip install -r requirements.txt
+   ```
 
 3. Configuration
 
-For example:
+   - Set up OpenAI & Milvus connection:
 
-```shell
-$ export OPENAI_API_KEY=your_keys_here  # Make sure your API key has access/credits for the selected service (default: gpt-3.5-turbo)
-$ export MILVUS_URI=https://localhost:19530  # This will connect to a local-hosted Milvus with port 19530
-$ export SQL_URI=sqlite:///./sqlite.db  # This will use SQLite with storage at ./sqlite.db
-```
+      ```shell
+      $ export OPENAI_API_KEY=your_keys_here  # Make sure your API key has access/credits for the selected service (default: gpt-3.5-turbo)
+      $ export MILVUS_URI=https://localhost:19530  # This will connect to a local-hosted Milvus with port 19530
+      $ export SQL_URI=sqlite:///./sqlite.db  # This will use SQLite with storage at ./sqlite.db
+      ```
 
-Refer to [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration) for more detailed instructions.
+   - [Optional] Enable scalar store using Elastic:
+
+      ```shell
+      $ export USE_SCALAR=True
+      $ export ES_CLOUD_ID=your_elastic_cloud_id
+      $ export ES_USER=your_elastic_username
+      $ export ES_PASSWORD=your_elastic_password
+      ```
+
+   Refer to [Configuration](https://github.com/zilliztech/akcio/wiki/Configuration) for more detailed instructions.
 
 
 4. Start Gradio
 
-```shell
-python gradio_demo.py --towhee
-# python gradio_demo.py --langchain
-```
+   ```shell
+   python gradio_demo.py --towhee
+   # python gradio_demo.py --langchain
+   ```
 
-<p align='center'>
-   <img src='https://github.com/towhee-io/data/raw/main/akcio/gradio_run.png' width='60%'>
-</p>
+   <p align='center'>
+      <img src='https://github.com/towhee-io/data/raw/main/akcio/gradio_run.png' width='60%'>
+   </p>
 
 
 5. Open in browser
 
-Open local or public url returned by step 4 to access the online demo.
+   Open local or public url returned by step 4 to access the online demo.
 
 ## Play it Online
 

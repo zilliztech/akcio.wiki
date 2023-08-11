@@ -185,10 +185,11 @@ You need to check if your services are available using default values:
 
     SCALARDB_CONFIG = {
         'connection_args': {
-            'hosts': os.getenv('ES_HOSTS', 'https://localhost:9200'),
+            'cloud_id': os.getenv('ES_CLOUD_ID'),
             'ca_certs': os.getenv('ES_CA_CERTS', None),
             'basic_auth': (os.getenv('ES_USER', 'user_name'), os.getenv('ES_PASSWORD', 'es_password'))
             },
+        'top_k': 5
     }
     ```
 
