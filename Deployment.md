@@ -203,8 +203,8 @@ You can also start a service with simple user interface powered by Gradio:
 **1. Start with Towhee or LangChain:**
 
 ```shell
-$ python start_gradio.py --towhee
-# $ python start_gradio.py --langchain
+$ python gradio_demo.py --towhee
+# $ python gradio_demo.py --langchain
 ```
 
 **2. Visit via browser:**
