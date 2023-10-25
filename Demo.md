@@ -10,8 +10,8 @@
 At a minimum, Akcio requires Large Language Model (LLM) API and a vector database to work properly. Before getting started, you need to have  an LLM API token at hand from one of the [supported LLM API providers] and a running vector database that Akcio can establish connection with.
 
 For example, if you're using **default** modules, you should prepare:
-- LLM: [OpenAI API Key](https://platform.openai.com/account/api-keys)(https://github.com/zilliztech/akcio/wiki/Configuration#llm).
-- Vector Databases: [Milvus](https://milvus.io/docs) or [Zilliz Cloud vector database](https://zilliz.com/doc/quick_start) (currently only dedicated cluster is supported)
+- LLM: [OpenAI API Key](https://github.com/zilliztech/akcio/wiki/Configuration#llm). You can get your key [here](https://platform.openai.com/account/api-keys).
+- Vector Databases: [Milvus](https://milvus.io/docs) or [Zilliz Cloud vector database](https://zilliz.com/doc/quick_start).
 
 Follow steps below to build a demo with Gradio web UI:
 
@@ -34,10 +34,8 @@ Follow steps below to build a demo with Gradio web UI:
 
       ```shell
       $ export OPENAI_API_KEY=your_keys_here  # Make sure your API key has access/credits for the selected service (default: gpt-3.5-turbo)
-      $ export MILVUS_URI=https://localhost:19530  # For local-hosted Milvus at port 19530. If using Zilliz Cloud, replace with the endpoint shown on the cluster page.
-      $ export MILVUS_USER=db_admin # Only required if using Zilliz Cloud vector database. User is "db_admin".
-      $ export MILVUS_PASSWORD=your_cluster_password # Only required if using Zilliz Cloud vector database. Fill in the password for the cluster.
-      $ export MILVUS_SECURE=True # Set to "True" if using Zilliz Cloud. Otherwise omit it or set to "False".
+      $ export ZILLIZ_URI=https://localhost:19530  # For local-hosted Milvus at port 19530. If using Zilliz Cloud, replace with the endpoint shown on the cluster page.
+      $ export ZILLIZ_TOKEN=your_cluster_api_key # Only required if using Zilliz Cloud vector database.
       $ export SQL_URI=sqlite:///./sqlite.db  # This will use SQLite with storage at ./sqlite.db
       ```
 

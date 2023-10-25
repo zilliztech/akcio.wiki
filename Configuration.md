@@ -163,10 +163,8 @@ You need to check if your services are available using default values:
     ```python
     VECTORDB_CONFIG = {
         'connection_args': {
-            'uri': os.getenv('MILVUS_URI', 'https://localhost:19530'),
-            'user': os.getenv('MILVUS_USER', ''),
-            'password': os.getenv('MILVUS_PASSWORD', ''),
-            'secure': True if os.getenv('MILVUS_SECURE', 'False').lower() == 'true' else False
+            'uri': os.getenv('ZILLIZ_URI', 'https://localhost:19530'),
+            'token': os.getenv('ZILLIZ_TOKEN', None)
             },
         'top_k': 10,
         'threshold': 0.6,
@@ -196,7 +194,7 @@ You need to check if your services are available using default values:
 - SQL database for Memory:
     ```python
     MEMORYDB_CONFIG = {
-        'connect_str': os.getenv('SQL_URI', 'postgresql://postgres:postgres@localhost/chat_history')
+        'connect_str': os.getenv('SQL_URI', 'sqlite:///./sqlite.db')
     }
     ```
 
@@ -204,10 +202,8 @@ You can also configure the following arguments via environment argument:
 
 ```shell
 # Set up Vector Store (eg. Milvus)
-$ export MILVUS_URI=https://localhost:19530
-$ export MILVUS_USER=your_milvus_user  # skip if none
-$ export MILVUS_PASSWORD=your_milvus_password  # skip if none
-$ export MILVUS_SECURE=True  # skip if False
+$ export ZILLIZ_URI=http://localhost:19530 # replace with your uri
+$ export ZILLIZ_TOKEN=your_zilliz_api_key  # skip if none
 
 # Set up Scalar Store (eg. Elastic)
 $ export USE_SCALAR=True
@@ -216,8 +212,8 @@ $ export ES_CA_CERTS=path/to/es_ca_certs
 $ export ES_USER=your_es_user
 $ export ES_PASSWORD=your_es_password
 
-# Set up Memory Store (eg. Postgresql)
-$ export SQL_URI=postgresql://postgres:postgres@localhost/chat_history
+# Set up Memory Store (eg. SQLite)
+$ export SQL_URI=sqlite:///./sqlite.db
 ```
 
 ## DataLoader

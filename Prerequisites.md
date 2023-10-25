@@ -3,7 +3,7 @@ Here are some services for you to prepare:
 
 - Vector Store: [Milvus](https://milvus.io/docs) or [Zilliz Cloud](https://zilliz.com/doc/quick_start)
 - Scalar Store: [Elastic](https://https://www.elastic.co/) (This is only required when `USE_SCALAR = True` in [config.py](https://github.com/zilliztech/akcio/blob/main/config.py))
-- Memory Store: The required database depends on your `SQL_URI`. For example, the default `SQL_URI` requires [Postgresql](https://www.postgresqltutorial.com).
+- Memory Store: The required database depends on your `SQL_URI`. For example, the default `SQL_URI` uses local SQLite.
 
 Then you can follow steps below to download source codes and install required dependencies.
 

@@ -68,10 +68,8 @@ USE_SCALAR = os.getenv('USE_SCALAR', False)
 # Vector db configs
 VECTORDB_CONFIG = {
     'connection_args': {
-        'uri': os.getenv('MILVUS_URI', 'https://localhost:19530'),
-        'user': os.getenv('MILVUS_USER', ''),
-        'password': os.getenv('MILVUS_PASSWORD', ''),
-        'secure': True if os.getenv('MILVUS_SECURE', 'False').lower() == 'true' else False
+        'uri': os.getenv('ZILLIZ_URI', 'https://localhost:19530'),
+        'token': os.getenv('ZILLIZ_TOKEN', None)
         },
     'top_k': 10,
     'threshold': 0.6,
@@ -93,7 +91,7 @@ SCALARDB_CONFIG = {
 
 # Memory db configs
 MEMORYDB_CONFIG = {
-    'connect_str': os.getenv('SQL_URI', 'postgresql://postgres:postgres@localhost/chat_history')
+    'connect_str': os.getenv('SQL_URI', 'sqlite:///./sqlite.db')
 }
 
 
@@ -143,7 +141,7 @@ you just need to follow commands below:
 
 - Set up Vector Store (eg. Milvus or Zilliz Cloud)
     ```shell
-    $ export MILVUS_URI=https://localhost:19530
+    $ export ZILLIZ_URI=https://localhost:19530
     ```
 
 - (Optional) Set up Scalar Store (eg. Elastic)
@@ -157,7 +155,7 @@ you just need to follow commands below:
 
 - Set up Memory Store (eg. Postgresql)
     ```shell
-    $ export SQL_URI=postgresql://postgres:postgres@localhost/chat_history
+    $ export SQL_URI=sqlite:///./sqlite.db
     ```
 
     Make sure you have the database service ready with the proper uri.
